@@ -1,0 +1,111 @@
+[{
+    "id":1,
+    "name":"Strawberry",
+    "Protein": "0.7 g",
+    "Fat": "0.3 g",
+    "Carbohydrates": "7.7 g",
+    "prix":10,
+    "Goût" : "Sucrée, légèrement acidulée.",
+    "Bienfaits" : "Riche en vitamine C, antioxydants et fibres. Aide à renforcer l’immunité et améliore la digestion."
+
+
+}
+,
+{
+    "id":2,
+    "name":"Pomegranate",
+    "Protein": "0.4 g",
+    "Fat": "0.3 g",
+    "Carbohydrates": "13.8 g"  ,
+    "prix":12,
+    "Goût" : "Sucré avec une légère acidité.",
+    "Bienfaits" : "Très riche en antioxydants, bon pour le cœur, réduit l’inflammation et améliore la circulation sanguine."
+
+}
+,
+{
+    "id":3,
+    "name":"Apple",
+    "Protein": "0.5 g",
+    "Fat": "0.1 g",
+    "Carbohydrates": "13.1 g",
+    "prix":12,
+    "Goût" : "Doux, croquant, parfois légèrement acidulé.",
+    "Bienfaits" : "Favorise la satiété, améliore la digestion, protège le cœur grâce aux fibres et antioxydants."
+}
+,
+{
+    "id":4,
+    "name":"Pineapple",
+    "Protein": "2.0 g",
+    "Fat": "14.7 g",
+    "Carbohydrates": "8.5 g",
+    "prix":9,
+    "Goût" : "Très sucré et acidulé.",
+    "Bienfaits" : "Contient la bromélaïne, une enzyme qui aide la digestion. Riche en vitamine C et anti-inflammatoire."
+}
+,
+{
+    "id":5,
+    "name":"Avocado",
+    "Protein": "2.2 g",
+    "Fat": "0.7 g",
+    "Carbohydrates": "13.0 g",
+    "prix":10,
+    "Goût" :"Crémeux, doux, légèrement noisette.",
+    "Bienfaits" : "Très riche en graisses saines, bon pour le cœur et la peau. Apporte beaucoup de vitamines et minéraux."
+}
+,{
+    "id":6,
+    "name":"Passion",
+    "Protein": "1.1 g",
+    "Fat": "0.3 g",
+    "Carbohydrates": "22.8 g",
+    "prix":13,
+    "Goût" : "Très aromatique, sucré et acidulé.",
+    "Bienfaits" : "Source de fibres, vitamines A et C. Aide l’immunité et améliore le transit."
+}
+,
+{
+    "id":7,
+    "name":"banana",
+    "Protein": "1.2 g",
+    "Fat": "0.4 g",
+    "Carbohydrates": "9.8 g",
+    "prix":7,
+    "Goût" : "Sucré avec une légère acidité.",
+    "Bienfaits" : "Très riche en antioxydants, bon pour le cœur, réduit l’inflammation et améliore la circulation sanguine."
+}
+,
+{
+    "id":8,
+    "name":"Dragon Fruit",
+    "Protein": "1.1 g",
+    "Fat": "0.5 g",
+    "Carbohydrates": "14.7 g",
+    "prix":10,
+    "Goût" : "Légèrement sucré, doux et rafraîchissant.",
+    "Bienfaits" : "Riche en fibres, vitamine C et bons antioxydants. Aide la digestion et hydrate le corps."
+}
+,
+{
+    "id":9,
+    "name":"Kiwi",
+    "Protein": "0.9 g",
+    "Fat": "0.1 g",
+    "Carbohydrates": "9.4 g",
+    "prix":5,
+    "Goût" : "Sucré et légèrement acidulé, très rafraîchissant.",
+    "Bienfaits":"Extrêmement riche en vitamine C (plus que l’orange).Améliore l’immunité.Très bon pour la digestion grâce aux fibres.Aide à réduire la fatigue et soutient la santé de la peau."
+}
+,
+{
+    "id":10,
+    "name":"Orange",
+    "Protein": "1.7 g",
+    "Fat": "1.2 g",
+    "Carbohydrates": "14.7 g",
+    "prix":7,
+    "Goût" : "Sucré, juteux, avec une légère acidité.",
+    "Bienfaits":"Source principale de vitamine C, renforce le système immunitaire.Hydrate le corps grâce à son jus riche en eau.Protège le cœur et diminue l’inflammation.Bonne pour la peau grâce aux antioxydants."
+}]
